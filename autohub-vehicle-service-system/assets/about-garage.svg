@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+  <rect width="600" height="380" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="30" y="30" width="540" height="220" rx="12" fill="#0f172a"/>
+  <!-- Hydraulic Lift -->
+  <rect x="140" y="95" width="16" height="155" fill="#2563eb"/>
+  <rect x="444" y="95" width="16" height="155" fill="#2563eb"/>
+  <rect x="125" y="185" width="350" height="12" rx="4" fill="#3b82f6"/>
+  <!-- Car on Lift -->
+  <path d="M165 165 Q175 135 220 130 L275 100 Q315 90 385 95 L435 128 Q465 135 470 165 L470 182 L165 182 Z" fill="#ffffff"/>
+  <circle cx="220" cy="182" r="24" fill="#1e293b"/><circle cx="220" cy="182" r="12" fill="#3b82f6"/>
+  <circle cx="415" cy="182" r="24" fill="#1e293b"/><circle cx="415" cy="182" r="12" fill="#3b82f6"/>
+  <!-- Bottom Stats Strip -->
+  <rect x="30" y="270" width="165" height="80" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="50" y="305" fill="#1d4ed8" font-family="Arial, sans-serif" font-size="22" font-weight="bold">15,000+</text>
+  <text x="50" y="330" fill="#334155" font-family="Arial, sans-serif" font-size="13">Vehicles Serviced</text>
+  <rect x="217" y="270" width="165" height="80" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="237" y="305" fill="#1d4ed8" font-family="Arial, sans-serif" font-size="22" font-weight="bold">45+ ASE</text>
+  <text x="237" y="330" fill="#334155" font-family="Arial, sans-serif" font-size="13">Certified Mechanics</text>
+  <rect x="405" y="270" width="165" height="80" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="425" y="305" fill="#1d4ed8" font-family="Arial, sans-serif" font-size="22" font-weight="bold">4.9 / 5.0</text>
+  <text x="425" y="330" fill="#334155" font-family="Arial, sans-serif" font-size="13">Customer Rating</text>
+</svg>
